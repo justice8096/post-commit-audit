@@ -142,6 +142,14 @@ skills/post-commit-audit/
     run-audit-suite.sh                        # Shell orchestrator for the 5-audit pipeline
 ```
 
+## Data and privacy
+
+- The skill collects nothing and sends nothing.
+- Claude reads the source code of the project you name. It writes its reports to an `audits/` folder in that project.
+- Reports can quote file paths and code from the project. Read them before you commit them to a public repository.
+- Claude commits or pushes the reports only when you ask.
+- Your Claude conversation is covered by Anthropic's privacy policy: https://www.anthropic.com/legal/privacy
+
 ## License
 
-MIT
+CC0-1.0. See `LICENSE`.

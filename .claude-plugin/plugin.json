@@ -1,14 +1,13 @@
 {
-  "name": "Post-Commit Audit",
-  "version": "1.2.1",
-  "description": "Unified post-commit security and compliance audit suite — orchestrates SAST/DAST scanning, supply chain auditing, CWE mapping, LLM compliance reporting, and contribution analysis",
-  "author": "Justice",
+  "name": "post-commit-audit",
+  "version": "1.2.2",
+  "description": "Runs a security and compliance audit after a major git check-in: SAST/DAST scan, supply chain audit, CWE mapping, an LLM compliance report and a contribution analysis.",
+  "author": {
+    "name": "Justice E. Chase",
+    "url": "https://github.com/justice8096"
+  },
   "license": "CC0-1.0",
-  "skills": [
-    {
-      "id": "post-commit-audit",
-      "name": "Post-Commit Audit",
-      "description": "Full security and compliance quality gate — runs all scanners in parallel and generates LLM compliance and contribution analysis reports"
-    }
-  ]
+  "homepage": "https://github.com/justice8096/post-commit-audit",
+  "repository": "https://github.com/justice8096/post-commit-audit",
+  "keywords": ["security", "audit", "compliance", "sast", "supply-chain"]
 }

@@ -15,6 +15,16 @@ All four drivers affect admissibility / persuasive weight of downstream artifact
 
 ## [Unreleased]
 
+## [1.2.2] - 2026-12-09
+
+- `[structural]` Plugin manifest corrected for the Anthropic plugin directory: name is `post-commit-audit`, author is an object, repository and keywords added, the non-standard `skills` list removed.
+- `[defect]` Double-encoded dash characters removed from the manifest description.
+- `[defect]` README named the licence as MIT. The `LICENSE` file is CC0-1.0, and the README now says so.
+- `[structural]` Skill front matter: the description is one quoted line; `author` and `license` keys removed (they live in the manifest).
+- `[structural]` New directory edition: a build and gate, a check on every pull request, and a workflow that publishes to a `directory` branch on each version tag. The edition leaves out the shell script and the sections that describe it.
+- `[structural]` README gained a Data and privacy section. An icon was added. Line endings are set to LF.
+- No change to the audit sequence, the scoring rubrics or the framework versions.
+
 ## [1.2.1] — 2026-05-17
 
 ### Fixed `[defect]`

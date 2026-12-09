@@ -1,15 +1,7 @@
 ---
 name: post-commit-audit
-description: >
-  This skill should be used when the user asks to "run the full audit", "post-commit audit",
-  "security check after merge", "run all security scanners", "compliance sweep", "audit this commit",
-  "run the standard checks", or "full security pass", and after any major feature branch merge,
-  release tag, or significant code push. Appropriate whenever a substantial coding task has been
-  pushed to git and a quality gate check is needed. Runs sast-dast-scanner, supply-chain-security,
-  and cwe-mapper in parallel, then produces an LLM Compliance report and Contribution Analysis matrix.
-version: 1.2.1
-author: Justice
-license: CC0-1.0
+description: "Run the full security and compliance audit on a project after a major commit, merge or release: SAST/DAST scan, supply chain audit, CWE mapping, an LLM compliance report and a contribution analysis. Use when the user asks to run the full audit, a post-commit audit, a compliance sweep, all security scanners, or to audit this commit."
+version: 1.2.2
 ---
 
 # Post-Commit Audit Skill
