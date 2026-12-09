@@ -24,3 +24,6 @@ Desktop.ini
 # Logs
 *.log
 # Test
+
+# Directory edition build output
+dist/

@@ -1,0 +1,9 @@
+# Files that go into the Anthropic directory edition.
+# One path per line. "source -> destination" renames on the way.
+# A line that starts with ! names a path to leave out.
+.claude-plugin/plugin.json
+.claude-plugin/icon.png
+skills
+!skills/post-commit-audit/scripts
+README.md
+LICENSE

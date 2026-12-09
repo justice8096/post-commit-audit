@@ -1,0 +1,5 @@
+# Sections removed from the directory edition. Each line: file :: Heading
+skills/post-commit-audit/SKILL.md :: Scripts
+README.md :: Installation
+README.md :: Usage
+README.md :: Project Structure
